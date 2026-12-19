@@ -1,0 +1,9 @@
+Stage,Touchpoint,User_Emotion,Emotion_Valence,Pain_Point,Opportunity
+Discover app,Social media / app store,Curious,Positive,Unsure if app suits a beginner,Show beginner benefits and clear screenshots.
+Open app,Welcome screen,Interested,Positive,Too much introductory text,Use a short welcome and one clear Start button.
+Create account,Sign-up form,Hopeful,Neutral,Long form or unclear password rules,Use simple sign-up and clear validation.
+Set fitness goal,Goal selection,Motivated,Positive,Goals may feel broad or confusing,Use simple labels and examples.
+Choose fitness level,Level selection,Unsure,Mixed,User may not know their level,Explain levels and allow changes later.
+Set schedule,Workout days and duration,Concerned,Mixed,Rigid schedules may not fit busy routines,Offer flexible days and short sessions.
+Enter profile details,Personal details form,Cautious,Negative,Unclear why personal details are needed,Explain the purpose and mark optional fields.
+See confirmation,Personalized plan summary,Confident,Positive,Generic confirmation lacks direction,Show selections and a clear next action.
